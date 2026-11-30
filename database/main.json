@@ -2,7 +2,38 @@
   "users": [],
   "products": [],
   "deposits": [],
-  "settings": [],
+  "settings": [
+    {
+      "key": "deposit_enabled",
+      "value": "1",
+      "_id": "ae18e13dec0d46985bab5941"
+    },
+    {
+      "key": "dana_number",
+      "value": "",
+      "_id": "30c43d194aea2b926bb751bb"
+    },
+    {
+      "key": "dana_name",
+      "value": "",
+      "_id": "810e2fccc9723f108540e9c4"
+    },
+    {
+      "key": "deposit_min",
+      "value": "1000",
+      "_id": "6a15c538215c5902576d2a1c"
+    },
+    {
+      "key": "qris_name",
+      "value": "OZIL - STORE",
+      "_id": "28da9636348bbc347b58aa09"
+    },
+    {
+      "key": "payment_mode",
+      "value": "manual",
+      "_id": "a1e63c7641fcd4b83a6ef261"
+    }
+  ],
   "vouchers": [],
   "scripts": [],
   "gift_orders": [],
