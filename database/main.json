@@ -192,6 +192,11 @@
       "key": "zapay_autoswitch_done",
       "_id": "e36c00cb1d150ade607527f9",
       "value": "1"
+    },
+    {
+      "key": "gift_mtproto_session",
+      "_id": "fd8f7c48c053ea8badcf14cc",
+      "value": "1BAAOMTQ5LjE1NC4xNjcuOTEAUHvLpukAeM4Xb/ec5CZUnWhTbrpcYcCHaCWoEeL0dHod1hvicU51CAA74AHsBrE/vNfaaKLS9NUQSgMpHImVvWwDezbZmRAr8uVrGVpUv2mln6yfidd8Sm1oxCJJK4jWen6gaBscgKo6onNVfQAffHbv5znl45wPIYyKCj57VBwLVrp4PJOKSSt4BYqJQDCzDCkDuAtSzFBA4vz5tEsWMJli6Fls1KvJy0XCHK2wV5H2vEWdnEhXWeZX3xHmveAM0FlhqZGrtwmNtmy7s6fti4S4CJLI6YkkK+VTmQ2SvFKp4BN6bRhXJYi7LpJVaTzmSAU7f7mXY5cRsnHc6l2576Y="
     }
   ],
   "vouchers": [],
