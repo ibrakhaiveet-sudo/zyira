@@ -135,18 +135,6 @@
       "status": "available",
       "created_at": "2026-11-30T09:21:57.316Z",
       "_id": "402b4b1dee55c0ade0db954c"
-    },
-    {
-      "real_id": "5092131884",
-      "phone": "6283896396104",
-      "price": 4500,
-      "category": "spam_limit",
-      "tag": "",
-      "two_fa": "88888",
-      "session_string": "1BQANOTEuMTA4LjU2LjE2NgG7fU9aGiBAArm3/89+MQDhFXiMRm/W8Y8gw1YBq+UqsMK1ksmiZmLHlpdbKZr3CMXXZnb7NjJ/MDGIlNkwZgydf5Qj2A+BwbQEZRDefV9+E9JX2yoHnLIWctOO7nL3Zl90ozlRAEISbxcJDo7uw7FtFoV5Cyw+q5kfWkTfB8jRztNVBthqhQhBAk4bRpt0+TOiLISI8UKzPEI4UdBlaz5LlJ7vF3+cFAqtCWpd/RH3fNpsedplK+aOSZPQoUPDgLrO/JD5eaaA1gpuC/runOyktEYSe0vEYpn+RGAMyrGplKfBve4HYKfci/j8TVt+/Mry+Xi9AfQ/l0dQ07ATRjpbLg==",
-      "status": "available",
-      "created_at": "2026-11-30T09:22:55.019Z",
-      "_id": "a8e7896d29d0c613fbde3892"
     }
   ],
   "deposits": [
