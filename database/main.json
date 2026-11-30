@@ -79,6 +79,16 @@
       "mutasi": [],
       "joined_at": "2026-11-30T10:07:52.066Z",
       "_id": "94d0414cf794d04b24728c25"
+    },
+    {
+      "user_id": 8654102236,
+      "username": "cewesabar",
+      "first_name": "Cange.",
+      "balance": 0,
+      "total_spent": 0,
+      "mutasi": [],
+      "joined_at": "2026-11-30T10:32:46.844Z",
+      "_id": "e3f8a91816b0cee41223f1e2"
     }
   ],
   "products": [
