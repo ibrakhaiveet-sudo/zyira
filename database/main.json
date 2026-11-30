@@ -109,6 +109,16 @@
       "mutasi": [],
       "joined_at": "2026-11-30T12:52:40.549Z",
       "_id": "327c7d68382607f1d4a57d73"
+    },
+    {
+      "user_id": 8365371519,
+      "username": "jasbb1",
+      "first_name": "ID 8 DC 5 LIMBUSE",
+      "balance": 0,
+      "total_spent": 0,
+      "mutasi": [],
+      "joined_at": "2026-11-30T20:06:31.299Z",
+      "_id": "434160f3b17ef689c05224b2"
     }
   ],
   "products": [
