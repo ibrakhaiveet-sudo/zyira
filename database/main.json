@@ -67,8 +67,13 @@
     },
     {
       "key": "payment_mode",
-      "value": "manual",
+      "value": "zapay",
       "_id": "a1e63c7641fcd4b83a6ef261"
+    },
+    {
+      "key": "zapay_autoswitch_done",
+      "_id": "e36c00cb1d150ade607527f9",
+      "value": "1"
     }
   ],
   "vouchers": [],
