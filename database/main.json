@@ -1,5 +1,16 @@
 {
-  "users": [],
+  "users": [
+    {
+      "user_id": 9271315670,
+      "username": "zyiraaa",
+      "first_name": "zyira",
+      "balance": 0,
+      "total_spent": 0,
+      "mutasi": [],
+      "joined_at": "2026-11-30T09:35:10.522Z",
+      "_id": "724b81136809b09c4ff7ddb7"
+    }
+  ],
   "products": [
     {
       "real_id": "5592477065",
