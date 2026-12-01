@@ -129,6 +129,16 @@
       "mutasi": [],
       "joined_at": "2026-12-01T06:41:51.906Z",
       "_id": "d05f79085d0b491617ff24ba"
+    },
+    {
+      "user_id": 8985018319,
+      "username": "roovaroo",
+      "first_name": "dm @h4tersz",
+      "balance": 0,
+      "total_spent": 0,
+      "mutasi": [],
+      "joined_at": "2026-12-01T08:11:45.272Z",
+      "_id": "a8a23a1630012b62514e2ffc"
     }
   ],
   "products": [
